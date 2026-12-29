@@ -2,6 +2,8 @@
 
 Group 6
 
+Русская версия: [README_ru.md](README_ru.md), разборы в папке `explanations_ru`.
+
 ## Five problems
 
 | Problem | Code | Step-by-step explanation |
